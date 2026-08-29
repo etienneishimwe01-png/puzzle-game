@@ -5,11 +5,19 @@
 ![Status](https://img.shields.io/badge/Status-Playable-22C55E)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+<img src="public/github-banner.svg" alt="Puzzle Game banner" width="100%" />
+
 A polished sliding-puzzle game built with Vue 3 for quick, responsive gameplay. The project includes multiple puzzle levels, a challenge selection flow, and a clean game interface designed for a modern desktop/browser presentation.
 
-## Preview
+## About / Project showcase
 
-![Puzzle Game preview](public/puzzle-preview.svg)
+Puzzle Game is a lightweight browser-based challenge app focused on simplicity, responsiveness, and a satisfying gameplay loop. It combines an interactive puzzle selector, multi-level progression, and a clean visual design to create a polished mini-game experience.
+
+## Screenshot gallery
+
+<div align="center">
+  <img src="public/puzzle-preview.svg" alt="Puzzle Game main screen" width="720" />
+</div>
 
 ## Features
 
@@ -63,6 +71,14 @@ npm run build
 ```bash
 npm run lint
 ```
+
+## Roadmap
+
+- Add timer and scoring system
+- Improve puzzle animations and transitions
+- Add sound effects and level unlock logic
+- Expand puzzle catalog and game difficulty tuning
+- Prepare a more premium release polish for public demo use
 
 ## Notes
 

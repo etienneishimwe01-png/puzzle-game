@@ -1,0 +1,41 @@
+<svg width="1600" height="500" viewBox="0 0 1600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070B16"/>
+      <stop offset="1" stop-color="#101B2F"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#132238"/>
+      <stop offset="1" stop-color="#0C1526"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="500" rx="28" fill="url(#bg)"/>
+  <circle cx="1380" cy="120" r="210" fill="#1D4ED8" fill-opacity="0.28"/>
+  <circle cx="1460" cy="420" r="220" fill="#8B5CF6" fill-opacity="0.22"/>
+  <circle cx="180" cy="430" r="180" fill="#38BDF8" fill-opacity="0.14"/>
+
+  <rect x="90" y="70" width="1420" height="360" rx="26" fill="url(#panel)" stroke="#24314A"/>
+  <text x="132" y="180" fill="#F8FAFC" font-size="54" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Puzzle Game</text>
+  <text x="132" y="236" fill="#93C5FD" font-size="24" font-family="Segoe UI, Arial, sans-serif">Vue 3 • Arcade challenge experience</text>
+
+  <rect x="132" y="278" width="168" height="48" rx="14" fill="url(#accent)"/>
+  <text x="170" y="310" fill="#F8FAFC" font-size="22" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Play</text>
+
+  <rect x="915" y="110" width="510" height="260" rx="24" fill="#0B1220" stroke="#2B3348"/>
+  <rect x="945" y="140" width="150" height="44" rx="12" fill="#111827"/>
+  <text x="972" y="170" fill="#93C5FD" font-size="22" font-family="Segoe UI, Arial, sans-serif">Levels</text>
+
+  <rect x="945" y="200" width="390" height="56" rx="12" fill="#111827"/>
+  <text x="972" y="237" fill="#E5E7EB" font-size="24" font-family="Segoe UI, Arial, sans-serif">Choose a challenge</text>
+
+  <rect x="945" y="276" width="180" height="48" rx="12" fill="#111827"/>
+  <text x="975" y="308" fill="#E5E7EB" font-size="18" font-family="Segoe UI, Arial, sans-serif">Easy • Medium</text>
+
+  <rect x="1145" y="276" width="150" height="48" rx="12" fill="url(#accent)"/>
+  <text x="1186" y="308" fill="#F8FAFC" font-size="18" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Hard</text>
+</svg>
