@@ -39,6 +39,17 @@ Puzzle Game is a lightweight browser-based challenge app focused on simplicity, 
 - Clean, modern UI styling
 - Simple setup and fast local development workflow
 
+## Tech stack
+
+| Layer | Stack |
+| --- | --- |
+| Frontend | Vue 3 |
+| Language | JavaScript (ES6+) |
+| Build tooling | Vue CLI |
+| Runtime | Node.js 14+ |
+| Styling | Custom CSS + modern UI design |
+| Delivery | Lightweight browser game |
+
 ## Feature matrix
 
 | Area | Details |
@@ -68,6 +79,10 @@ This project is designed as a lightweight browser game that can be opened and pl
 - Add sound effects and level unlock logic
 - Expand puzzle catalog and game difficulty tuning
 - Prepare a more premium release polish for public demo use
+
+## Product-style summary
+
+> Built for quick play, clean presentation, and easy extension. This repo is purposefully lightweight, modern, and easy to showcase in a portfolio or demo environment.
 
 ## How it works
 
