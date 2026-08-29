@@ -1,5 +1,9 @@
 # Puzzle Game
 
+<div align="center">
+  <img src="public/project-logo.svg" alt="Puzzle Game logo" width="120" />
+</div>
+
 ![Vue](https://img.shields.io/badge/Vue-3-4FC08D?logo=vuedotjs&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black)
 ![Status](https://img.shields.io/badge/Status-Playable-22C55E)
@@ -26,6 +30,36 @@ Puzzle Game is a lightweight browser-based challenge app focused on simplicity, 
 - Animated gameplay and level selection flow
 - Clean, modern UI styling
 - Simple setup and fast local development workflow
+
+## Feature matrix
+
+| Area | Details |
+| --- | --- |
+| Gameplay | Sliding puzzle challenge flow with selectable levels |
+| UI | Clean browser experience built with Vue 3 components |
+| UX | Intuitive controls and modern visual styling |
+| Scalability | Easy to extend with more levels, scores, and features |
+| Delivery | Lightweight app suitable for demos, portfolio work, and learning |
+
+## Play now / Live demo / Roadmap
+
+### Play now
+Run the app locally with:
+
+```bash
+npm install
+npm run serve
+```
+
+### Live demo
+This project is designed as a lightweight browser game that can be opened and played immediately after local setup.
+
+### Roadmap
+- Add timer and scoring system
+- Improve puzzle animations and transitions
+- Add sound effects and level unlock logic
+- Expand puzzle catalog and game difficulty tuning
+- Prepare a more premium release polish for public demo use
 
 ## How it works
 
