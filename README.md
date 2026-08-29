@@ -6,12 +6,20 @@
 
 ![Vue](https://img.shields.io/badge/Vue-3-4FC08D?logo=vuedotjs&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black)
+![Node](https://img.shields.io/badge/Node-14%2B-339933?logo=node.js&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Playable-22C55E)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 <img src="public/github-banner.svg" alt="Puzzle Game banner" width="100%" />
 
-A polished sliding-puzzle game built with Vue 3 for quick, responsive gameplay. The project includes multiple puzzle levels, a challenge selection flow, and a clean game interface designed for a modern desktop/browser presentation.
+## Hero
+
+A modern, lightweight puzzle game built with Vue 3 for fast play sessions, clean visuals, and a fun challenge loop.
+
+<div align="center">
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Play%20Locally-%F0%9F%8E%AF-22C55E?style=for-the-badge" alt="Play locally" /></a>
+  <a href="#roadmap"><img src="https://img.shields.io/badge/Roadmap-%E2%9C%93-2563EB?style=for-the-badge" alt="Roadmap" /></a>
+</div>
 
 ## About / Project showcase
 
@@ -105,14 +113,6 @@ npm run build
 ```bash
 npm run lint
 ```
-
-## Roadmap
-
-- Add timer and scoring system
-- Improve puzzle animations and transitions
-- Add sound effects and level unlock logic
-- Expand puzzle catalog and game difficulty tuning
-- Prepare a more premium release polish for public demo use
 
 ## Notes
 
